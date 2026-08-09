@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode CSV Exporter",
+  "version": "1.0.0",
+  "description": "Downloads your full LeetCode submission history as a CSV.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
